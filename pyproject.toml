@@ -1,0 +1,23 @@
+[project]
+name = "firecrawl-pricing-tracker"
+version = "0.1.0"
+description = "Track competitor SaaS pricing changes using Firecrawl + LLM extraction, with Discord alerts."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "firecrawl-py>=2.0.0",
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+    "requests>=2.31",
+]
+
+[project.scripts]
+pricing-tracker = "pricing_tracker:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pricing_tracker.py"]

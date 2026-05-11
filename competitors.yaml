@@ -1,0 +1,11 @@
+competitors:
+  - name: Firecrawl
+    url: https://www.firecrawl.dev/pricing
+  - name: ScrapingBee
+    url: https://www.scrapingbee.com/pricing/
+  - name: Apify
+    url: https://apify.com/pricing
+  - name: Bright Data
+    url: https://brightdata.com/pricing/web-scraper
+  - name: Zyte
+    url: https://www.zyte.com/pricing/
